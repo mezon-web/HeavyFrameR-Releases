@@ -4,9 +4,9 @@
 
 RIVETの前蹴りで相手を大きく押し返す。SKIDの車輪で足元に潜り込み、蹴り上げた相手にもう一発。体格も間合いも違う6機から相棒を選ぶ、横視点の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード（v0.1.29・ZIP・約102 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.29/HeavyFrameR-0.1.29-win-x64.zip)**
+**[Windows 64bit版をダウンロード（v0.1.31・ZIP・約106 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.31/HeavyFrameR-0.1.31-win-x64.zip)**
 
-[遊び方と必殺技一覧](遊び方.md)　｜　[リリース情報](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.29)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.29/HeavyFrameR-0.1.29-win-x64.zip.sha256)
+[遊び方と必殺技一覧](遊び方.md)　｜　[リリース情報](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.31)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.31/HeavyFrameR-0.1.31-win-x64.zip.sha256)
 
 ![Heavy Frame Rのタイトル画面。RIVETとBASTIONが向かい合う](images/title.png)
 
@@ -19,7 +19,13 @@ RIVETの前蹴りで相手を大きく押し返す。SKIDの車輪で足元に�
 
 日本語・オフライン対応。インストールは不要です。ゲームパッドとキーボードに対応しています。試合は1ラウンド99秒、2ラウンド先取です。
 
-## 今回の見どころ
+## v0.1.31の見どころ
+
+機体を選ぶと、低い英語の声がその名を読み上げます。開幕の「FIGHT!」から勝者のコールまで、対戦でも観戦でもアナウンスが流れます。音量は[設定で個別に調整](遊び方.md#英語アナウンス)できます。
+
+Lv2必殺技で決着すると、BGMと効果音の余韻に「SPECIAL K.O.」の声が重なります。両機が着地してから勝利ポーズに入るまでの間も少し長くなりました。
+
+## 6つのステージと観戦モード
 
 雨の高架線を走る列車、雪原に広がるオーロラ、軌道上から見下ろす地球。ラウンドが進むたびに景色が変わります。観戦モードでは、好きな2機のCPU戦を登場から勝利ポーズまで楽しめます。
 
