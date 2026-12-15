@@ -4,9 +4,9 @@
 
 RIVETの前蹴りで相手を大きく押し返す。SKIDの車輪で足元に潜り込み、蹴り上げた相手にもう一発。体格も間合いも違う6機から相棒を選ぶ、横視点の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード（v0.1.25・ZIP・約90 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.25/HeavyFrameR-0.1.25-win-x64.zip)**
+**[Windows 64bit版をダウンロード（v0.1.29・ZIP・約102 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.29/HeavyFrameR-0.1.29-win-x64.zip)**
 
-[遊び方と必殺技一覧](遊び方.md)　｜　[リリース情報](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.25)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.25/HeavyFrameR-0.1.25-win-x64.zip.sha256)
+[遊び方と必殺技一覧](遊び方.md)　｜　[リリース情報](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.29)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.29/HeavyFrameR-0.1.29-win-x64.zip.sha256)
 
 ![Heavy Frame Rのタイトル画面。RIVETとBASTIONが向かい合う](images/title.png)
 
@@ -14,15 +14,22 @@ RIVETの前蹴りで相手を大きく押し返す。SKIDの車輪で足元に�
 
 1. ZIPを右クリックして「すべて展開」を選び、書き込み可能なフォルダーに展開します。
 2. 展開先の `Heavy Frame R` フォルダーにある `Heavy Frame R.exe` を起動します。
-3. ひとりなら「CPU対戦」、同じPCでふたりなら「ローカル対戦」を選びます。
+3. タイトルの「対戦モード」で左右を押し、CPU対戦・ローカル対戦・観戦モードを選びます。
+4. 2機を決めたら全6ステージから戦場を選びます。迷ったら「RANDOM」で始められます。
 
 日本語・オフライン対応。インストールは不要です。ゲームパッドとキーボードに対応しています。試合は1ラウンド99秒、2ラウンド先取です。
+
+## 今回の見どころ
+
+雨の高架線を走る列車、雪原に広がるオーロラ、軌道上から見下ろす地球。ラウンドが進むたびに景色が変わります。観戦モードでは、好きな2機のCPU戦を登場から勝利ポーズまで楽しめます。
+
+![洋上施設のステージ選択](images/stage.png)
 
 ## 最初の一戦
 
 相手の方向に2回入れてダッシュ。近づいたら弱パンチから強キックへ。押し返されたら、後ろに入れてガードしながら相手の出方を見ましょう。攻撃で画面下のゲージがたまったら、Xbox配置の **RB** で1本、**RT** で2本を使って必殺技を出せます。
 
-![小型のSKIDと四腕のGANTRYが夕暮れの工業地帯で対峙する](images/skid-gantry.png)
+![小型のSKIDと四腕のGANTRYが雨天高速都市で対峙する](images/skid-gantry.png)
 
 | 機体 | 試してみたい一手 |
 | --- | --- |
