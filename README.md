@@ -2,9 +2,17 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.48（約121 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.48/HeavyFrameR-0.1.48-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.48/HeavyFrameR-0.1.48-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.48)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.51（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.51/HeavyFrameR-0.1.51-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.51/HeavyFrameR-0.1.51-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.51)　｜　[遊び方](遊び方.md)
 
 ![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
+
+## v0.1.51 の見どころ
+
+拳の分割装甲から車輪のスポーク、双環の裏側まで、全8機の外装と駆動部を更新しました。装甲が外れると、機体ごとに異なる内部機構が現れます。
+
+![RIVETの踏み込みに合わせて火花と金属片が飛ぶ場面](images/impact.png)
+
+直撃すると熱を帯びた金属片が飛び散り、ガードすると青白い光が防御面を走ります。連続攻撃の途中でも、次の一撃が入ったかどうかを見分けられます。
 
 ## 最初の対戦
 
