@@ -2,17 +2,21 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.53（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.53/HeavyFrameR-0.1.53-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.53/HeavyFrameR-0.1.53-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.53)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.57（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.57/HeavyFrameR-0.1.57-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.57/HeavyFrameR-0.1.57-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.57)　｜　[遊び方](遊び方.md)
 
 ![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
 
-## v0.1.53 の見どころ
+## v0.1.57 の見どころ
 
-**GANTRYの四腕で、相手の守りを揺さぶろう。** 立ち強パンチ「二段杭打ち」は、下の両腕で胴を打ち、上の両腕で畳みかける二段技です。前＋強パンチでは、四つの拳を一斉に突き出します。
+**CALDERAのLv2は、地上と空中で狙い方が変わります。** 地上でRTを押すと「WORLD BREAKER」。踏み込んで巨拳を振り下ろし、地割れから大噴火まで最大4段の攻撃を繰り出します。離れた相手の足元にも噴火が届きます。
 
-![月明かりの下で上下の拳を構える通常カラーと別カラーのGANTRY](images/gantry.png)
+![CALDERAのWORLD BREAKERで離れたRIVETの足元が噴き上がる瞬間](images/world-breaker.png)
 
-少し離れた相手には、しゃがみ強キック「地盤沈下」。足元から大きく床が割れ、これまでより約11％遠くまで届きます。ガードを固める相手には、短く踏み込んでつかむ地上Lv1「GRAB PRESS」を狙いましょう。
+ジャンプ中にRTを押すと「METEOR FALL」。発動した瞬間の相手の足元を狙い、両拳をそろえて急降下します。狙える距離には上限があり、着弾地点は途中で変わりません。迎え撃つ側はダッシュで離れて反撃を狙いましょう。
+
+**GANTRYの地上投げは、最後の一撃に注目。** Lv1「GRAB PRESS」は相手の耐久値が残り1でも、四腕で持ち上げてから床に叩きつけた瞬間に決着します。Lv2「DEMOLITION」も含め、投げられた相手が床に沈んでから起き上がるまでの時間が長くなりました。
+
+![GANTRYが四腕を引き抜き、床に叩きつけられたBASTIONが衝撃でのけぞる様子](images/grab-press.png)
 
 ## 最初の対戦
 
