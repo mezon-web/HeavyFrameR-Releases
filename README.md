@@ -2,17 +2,17 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.51（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.51/HeavyFrameR-0.1.51-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.51/HeavyFrameR-0.1.51-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.51)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.53（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.53/HeavyFrameR-0.1.53-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.53/HeavyFrameR-0.1.53-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.53)　｜　[遊び方](遊び方.md)
 
 ![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
 
-## v0.1.51 の見どころ
+## v0.1.53 の見どころ
 
-拳の分割装甲から車輪のスポーク、双環の裏側まで、全8機の外装と駆動部を更新しました。装甲が外れると、機体ごとに異なる内部機構が現れます。
+**GANTRYの四腕で、相手の守りを揺さぶろう。** 立ち強パンチ「二段杭打ち」は、下の両腕で胴を打ち、上の両腕で畳みかける二段技です。前＋強パンチでは、四つの拳を一斉に突き出します。
 
-![RIVETの踏み込みに合わせて火花と金属片が飛ぶ場面](images/impact.png)
+![月明かりの下で上下の拳を構える通常カラーと別カラーのGANTRY](images/gantry.png)
 
-直撃すると熱を帯びた金属片が飛び散り、ガードすると青白い光が防御面を走ります。連続攻撃の途中でも、次の一撃が入ったかどうかを見分けられます。
+少し離れた相手には、しゃがみ強キック「地盤沈下」。足元から大きく床が割れ、これまでより約11％遠くまで届きます。ガードを固める相手には、短く踏み込んでつかむ地上Lv1「GRAB PRESS」を狙いましょう。
 
 ## 最初の対戦
 
@@ -21,6 +21,8 @@
 3. 2機とステージを選んで対戦開始。1ラウンド99秒、2ラウンド先取で勝利です。
 
 ゲームパッドはX・Yでパンチ、A・Bでキック。攻めてゲージがたまったら、RBでLv1、RTでLv2の必殺技を出せます。[キーボード操作とボタン配置](遊び方.md#操作方法)も確認できます。
+
+![RIVETの踏み込みに合わせて火花と金属片が飛ぶ場面](images/impact.png)
 
 ## 全8機の戦い方
 
@@ -31,7 +33,7 @@
 | **RIVET** | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
 | **BASTION** | 分厚い装甲で前へ。肩とラムの三連打で押し込む。 |
 | **SKID** | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
-| **GANTRY** | ガードを固める相手に密着し、四腕でつかんで叩きつける。 |
+| **GANTRY** | 投げを警戒して跳ぶ相手を、しゃがみ強パンチで高く打ち上げる。 |
 | **LOOM** | 伸びる拳で遠くから牽制し、ワイヤーで手元へ引き寄せる。 |
 | **PRISM** | 相手の踏み込みに反撃を合わせ、浮遊ユニットで退路をふさぐ。 |
 | **CALDERA** | 巨拳で飛び込みを迎え撃ち、振り下ろした脚で地面ごと踏み砕く。 |
