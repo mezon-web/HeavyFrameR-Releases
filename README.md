@@ -2,21 +2,19 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.57（約125 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.57/HeavyFrameR-0.1.57-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.57/HeavyFrameR-0.1.57-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.57)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.58（約149 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.58/HeavyFrameR-0.1.58-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.58/HeavyFrameR-0.1.58-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.58)　｜　[遊び方](遊び方.md)
 
 ![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
 
-## v0.1.57 の見どころ
+## v0.1.58 の見どころ
 
-**CALDERAのLv2は、地上と空中で狙い方が変わります。** 地上でRTを押すと「WORLD BREAKER」。踏み込んで巨拳を振り下ろし、地割れから大噴火まで最大4段の攻撃を繰り出します。離れた相手の足元にも噴火が届きます。
+**全8ステージに専用の対戦曲が加わりました。** 豪雨の高速都市 RAIN CIRCUIT では「Chrome Pursuit」、月下の竹林 MOON GROVE では「Pale Moon」が流れます。観戦モードでも、ラウンドをまたいで同じ曲が続きます。
 
-![CALDERAのWORLD BREAKERで離れたRIVETの足元が噴き上がる瞬間](images/world-breaker.png)
+「設定」→「対戦BGM」で左右を押すと、従来の2曲を含む全10曲を試聴できます。好きな曲名を選んで、どのステージでもその曲で戦うこともできます。
 
-ジャンプ中にRTを押すと「METEOR FALL」。発動した瞬間の相手の足元を狙い、両拳をそろえて急降下します。狙える距離には上限があり、着弾地点は途中で変わりません。迎え撃つ側はダッシュで離れて反撃を狙いましょう。
+**旧版の設定を引き継いだ方へ**　以前の固定曲が選ばれています。ステージごとに曲を変えるには「対戦BGM」を「ステージ連動」に切り替えてください。
 
-**GANTRYの地上投げは、最後の一撃に注目。** Lv1「GRAB PRESS」は相手の耐久値が残り1でも、四腕で持ち上げてから床に叩きつけた瞬間に決着します。Lv2「DEMOLITION」も含め、投げられた相手が床に沈んでから起き上がるまでの時間が長くなりました。
-
-![GANTRYが四腕を引き抜き、床に叩きつけられたBASTIONが衝撃でのけぞる様子](images/grab-press.png)
+[ステージ別の曲名一覧](遊び方.md#ステージ選択)
 
 ## 最初の対戦
 
