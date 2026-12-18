@@ -2,21 +2,23 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.67（約171 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.67/HeavyFrameR-0.1.67-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.67/HeavyFrameR-0.1.67-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.67)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.83（約177 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.83/HeavyFrameR-0.1.83-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.83/HeavyFrameR-0.1.83-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.83)　｜　[遊び方](遊び方.md)
 
-![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
+![タイトル画面で向き合うCALDERAとLOOM](images/title.png)
 
-## v0.1.67 の見どころ
+## v0.1.83 の見どころ
 
-**全8機に4色ずつ、計32通りのカラーがそろいました。** 機体選択中に **LB／RB** で塗装を切り替えられます。同じ機体を選ぶと、先に決定した色を自動で飛ばします。[キーボードでのカラー変更](遊び方.md#機体カラー)
+**トレーニングモードで間合いを試せます。** 相手の行動を「被弾後ガード」にすると、次の一撃までつながるかを確認できます。VIEWボタンかキーボードのRで即リセット。[練習の設定と操作](遊び方.md#トレーニング)
 
-![カラー03と04で向かい合うCALDERA](images/colors.png)
+![トレーニングで相手の行動を設定](images/training.png)
 
-胸を守る装甲や腰の可動部も機体ごとに作り直しました。CALDERAが巨拳を振り上げると、肘の動きに合わせて肩の外装が持ち上がります。
+**PRISMの前＋強パンチ「六翼光槍」** は6枚の浮遊ユニットを上下から収束させ、離れた相手を一撃で突きます。接近されたら発生の早い二段の立ち強パンチで迎撃しましょう。
 
-- **GANTRY** は立ち強パンチを一度押すと、四本の腕で一発ずつ踏み込む「四連杭打ち」。地上Lv2はガード不能の投げです。
-- **LOOM** は前＋強パンチ「アンカー突き」で、立ち強パンチの間合いの外からでも相手を狙えます。
-- **ポーズ中の設定** では音量、対戦BGM、画面サイズ、ボタン配置などを変更できます。変更は自動で保存されます。
+![六翼光槍が相手に届く瞬間](images/lance.png)
+
+- 下から8フレーム以内に上を入力すると、通常の1.5倍の高さのハイジャンプ。空中ダッシュ後も勢いが残ります。
+- 通常技の押し戻しを調整。弱攻撃を連続でガードされたら、間合いを詰め直すか、長い技で次の一手を狙いましょう。
+- タイトル曲や打撃音も新しくなりました。MANTISの両必殺技は最終段の音量を抑えています。
 
 ## 最初の対戦
 
