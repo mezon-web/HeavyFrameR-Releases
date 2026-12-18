@@ -2,19 +2,21 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる全8機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.58（約149 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.58/HeavyFrameR-0.1.58-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.58/HeavyFrameR-0.1.58-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.58)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.67（約171 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.67/HeavyFrameR-0.1.67-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.67/HeavyFrameR-0.1.67-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.67)　｜　[遊び方](遊び方.md)
 
 ![タイトル画面で向き合うRIVETとMANTIS](images/title.png)
 
-## v0.1.58 の見どころ
+## v0.1.67 の見どころ
 
-**全8ステージに専用の対戦曲が加わりました。** 豪雨の高速都市 RAIN CIRCUIT では「Chrome Pursuit」、月下の竹林 MOON GROVE では「Pale Moon」が流れます。観戦モードでも、ラウンドをまたいで同じ曲が続きます。
+**全8機に4色ずつ、計32通りのカラーがそろいました。** 機体選択中に **LB／RB** で塗装を切り替えられます。同じ機体を選ぶと、先に決定した色を自動で飛ばします。[キーボードでのカラー変更](遊び方.md#機体カラー)
 
-「設定」→「対戦BGM」で左右を押すと、従来の2曲を含む全10曲を試聴できます。好きな曲名を選んで、どのステージでもその曲で戦うこともできます。
+![カラー03と04で向かい合うCALDERA](images/colors.png)
 
-**旧版の設定を引き継いだ方へ**　以前の固定曲が選ばれています。ステージごとに曲を変えるには「対戦BGM」を「ステージ連動」に切り替えてください。
+胸を守る装甲や腰の可動部も機体ごとに作り直しました。CALDERAが巨拳を振り上げると、肘の動きに合わせて肩の外装が持ち上がります。
 
-[ステージ別の曲名一覧](遊び方.md#ステージ選択)
+- **GANTRY** は立ち強パンチを一度押すと、四本の腕で一発ずつ踏み込む「四連杭打ち」。地上Lv2はガード不能の投げです。
+- **LOOM** は前＋強パンチ「アンカー突き」で、立ち強パンチの間合いの外からでも相手を狙えます。
+- **ポーズ中の設定** では音量、対戦BGM、画面サイズ、ボタン配置などを変更できます。変更は自動で保存されます。
 
 ## 最初の対戦
 
@@ -28,15 +30,15 @@
 
 ## 全8機の戦い方
 
-![超大型のCALDERAと双環を構えるMANTIS](images/caldera-mantis.png)
+![全8機の通常カラーと装甲](images/lineup.png)
 
 | 機体 | 試してみたい一手 |
 | --- | --- |
 | **RIVET** | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
 | **BASTION** | 分厚い装甲で前へ。肩とラムの三連打で押し込む。 |
 | **SKID** | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
-| **GANTRY** | 投げを警戒して跳ぶ相手を、しゃがみ強パンチで高く打ち上げる。 |
-| **LOOM** | 伸びる拳で遠くから牽制し、ワイヤーで手元へ引き寄せる。 |
+| **GANTRY** | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
+| **LOOM** | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
 | **PRISM** | 相手の踏み込みに反撃を合わせ、浮遊ユニットで退路をふさぐ。 |
 | **CALDERA** | 巨拳で飛び込みを迎え撃ち、振り下ろした脚で地面ごと踏み砕く。 |
 | **MANTIS** | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
