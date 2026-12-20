@@ -2,26 +2,26 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.92（約197 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.92/HeavyFrameR-0.1.92-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.92/HeavyFrameR-0.1.92-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.92)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.95（約197 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.95/HeavyFrameR-0.1.95-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.95/HeavyFrameR-0.1.95-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.95)　｜　[遊び方](遊び方.md)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
 
-## v0.1.92 の見どころ
+## v0.1.95 の見どころ
 
-「プレイ」を開くと、6つのモードが縦に並びます。初回は **アーケード** が選ばれているので、そのまま決定すると全10戦に挑めます。
-
-- 「設定」の **ゲームスピード** で、対戦の速さを100％・90％・80％から選べます。試合中にポーズして切り替えることもできます。
-- 拳や脚の軌跡が見えるようになり、空中ダッシュで相手の背後にも回り込みやすくなりました。
-- アーケードをクリアすると、ボスの両形態と地下格納庫「NEXUS ZERO」が解禁されます。最終2戦の練習には「ボス戦」を選べます。[連戦と解禁の詳細](遊び方.md#アーケード)
+- **前＋強パンチの後に間合いが開きます。** 全10機でヒット・ガード時の押し戻しを調整しました。GANTRYの「四腕破城槌」は踏み込みが約9％伸び、中距離からも狙えます。
+- **ジャンプ通常技は着地で終了。** 着地した瞬間からガードや地上攻撃に移れます。上を入れたままなら、すぐに跳び直せます。
+- **ボス戦の演出を一新。** HF-XXが歩みを止めて構え、装甲を脱いだHF-00に虹色の光が走ります。勝利ポーズでは全身の光が強まり、流れも加速します。
+- Lv2必殺技で決着したときの「SPECIAL K.O.」を約1.07秒表示します。
+- 「プレイ」は5項目になりました。アーケードの最終2戦を練習できる「ボス戦」は隠しモードです。[ボス戦の出し方](遊び方.md#最終2戦を練習する)
 
 <details>
 <summary>タイトルと「プレイ」のメニュー画面を見る</summary>
 
 ![Heavy Frame R タイトル画面](images/title.png)
 
-![アーケードを先頭に6つのモードが並ぶプレイメニュー](images/play.png)
+![アーケードを先頭に5つのモードが並ぶプレイメニュー](images/play.png)
 
 </details>
 
