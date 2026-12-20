@@ -4,17 +4,26 @@
 
 **[Windows 64bit版をダウンロード　v0.1.92（約197 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.92/HeavyFrameR-0.1.92-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.92/HeavyFrameR-0.1.92-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.92)　｜　[遊び方](遊び方.md)
 
-![Heavy Frame R タイトル画面](images/title.png)
+![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
+
+<a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
 
 ## v0.1.92 の見どころ
 
 「プレイ」を開くと、6つのモードが縦に並びます。初回は **アーケード** が選ばれているので、そのまま決定すると全10戦に挑めます。
 
-![アーケードを先頭に6つのモードが並ぶプレイメニュー](images/play.png)
-
 - 「設定」の **ゲームスピード** で、対戦の速さを100％・90％・80％から選べます。試合中にポーズして切り替えることもできます。
 - 拳や脚の軌跡が見えるようになり、空中ダッシュで相手の背後にも回り込みやすくなりました。
 - アーケードをクリアすると、ボスの両形態と地下格納庫「NEXUS ZERO」が解禁されます。最終2戦の練習には「ボス戦」を選べます。[連戦と解禁の詳細](遊び方.md#アーケード)
+
+<details>
+<summary>タイトルと「プレイ」のメニュー画面を見る</summary>
+
+![Heavy Frame R タイトル画面](images/title.png)
+
+![アーケードを先頭に6つのモードが並ぶプレイメニュー](images/play.png)
+
+</details>
 
 ## 最初の対戦
 
