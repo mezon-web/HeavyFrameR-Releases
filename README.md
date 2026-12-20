@@ -2,19 +2,20 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.95（約197 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.95/HeavyFrameR-0.1.95-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.95/HeavyFrameR-0.1.95-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.95)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.96（約205 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.96/HeavyFrameR-0.1.96-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.96/HeavyFrameR-0.1.96-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.96)　｜　[遊び方](遊び方.md)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
 
-## v0.1.95 の見どころ
+## v0.1.96 の見どころ
 
-- **前＋強パンチの後に間合いが開きます。** 全10機でヒット・ガード時の押し戻しを調整しました。GANTRYの「四腕破城槌」は踏み込みが約9％伸び、中距離からも狙えます。
-- **ジャンプ通常技は着地で終了。** 着地した瞬間からガードや地上攻撃に移れます。上を入れたままなら、すぐに跳び直せます。
-- **ボス戦の演出を一新。** HF-XXが歩みを止めて構え、装甲を脱いだHF-00に虹色の光が走ります。勝利ポーズでは全身の光が強まり、流れも加速します。
-- Lv2必殺技で決着したときの「SPECIAL K.O.」を約1.07秒表示します。
-- 「プレイ」は5項目になりました。アーケードの最終2戦を練習できる「ボス戦」は隠しモードです。[ボス戦の出し方](遊び方.md#最終2戦を練習する)
+勝利ポーズに合わせて、勝った機体の名前がパネルの中央に大きく現れます。下段には銀色の「WINS」。赤と青のメタリック文字を、通常8機と隠し2機の全機に用意しました。
+
+- 勝利パネルの横幅を約10％縮め、機体と背景がより広く見えるようにしました。
+- 同じ機体同士の対戦でも、上段の型式番号と「1P」「2P」「CPU」などの表示で勝者を確認できます。
+
+<a href="images/victory-red.png"><img src="images/victory-red.png" width="49%" alt="RIVETの勝利ポーズと赤い機体名"></a> <a href="images/victory-blue.png"><img src="images/victory-blue.png" width="49%" alt="HF-00の勝利ポーズと青い機体名"></a>
 
 <details>
 <summary>タイトルと「プレイ」のメニュー画面を見る</summary>
@@ -57,6 +58,8 @@
 同じ方向を素早く2回入れるとダッシュ。進行方向の斜め上で遠くへ跳び、逆の斜め上で急停止して真上に跳べます。相手が踏み込んできたら、後ろを入れて後退しながら攻撃をガードできます。
 
 [全20種の必殺技と使いどころ](遊び方.md#必殺技)
+
+アーケードの最終2戦を練習できる隠しモードもあります。[ボス戦の出し方](遊び方.md#最終2戦を練習する)
 
 ## 8つのホームステージと地下格納庫
 
