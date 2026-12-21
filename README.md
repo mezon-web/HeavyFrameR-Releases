@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.99/HeavyFrameR-0.1.99-win-x64.zip)**　｜　v0.1.99・Windows x64・ZIP・約218.1 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.0/HeavyFrameR-0.2.0-win-x64.zip)**　｜　v0.2.0・Windows x64・ZIP・約208.7 MB
 
-[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.99)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.99/HeavyFrameR-0.1.99-win-x64.zip.sha256)
+[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.0)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.0/HeavyFrameR-0.2.0-win-x64.zip.sha256)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.1.99](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.99)では、アーケード終盤に専用曲を2曲追加し、攻撃やダメージから構えに戻る動きと、演出をスキップしたときの画面の切り替えを滑らかにしました。
+[v0.2.0](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.0)では、機体選択画面の顔アイコンと機体名を大きくし、左右の情報パネルを調整しました。全10機の肩書も一新しました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -46,18 +46,18 @@
 
 ![通常8機の通常カラーと装甲](images/lineup.png)
 
-| 機体 | 試してみたい一手 |
-| --- | --- |
-| **RIVET** | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
-| **BASTION** | 分厚い装甲で前へ。肩とラムの三連打で押し込む。 |
-| **SKID** | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
-| **GANTRY** | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
-| **LOOM** | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
-| **PRISM** | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
-| **CALDERA** | 巨拳で飛び込みを迎え撃ち、振り下ろした脚で地面ごと踏み砕く。 |
-| **MANTIS** | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
-| **HF-XX** | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
-| **HF-00** | 大股で間合いを詰め、腰を回したミドルキックで胴を狙う。 |
+| 機体 | 肩書 | 試してみたい一手 |
+| --- | --- | --- |
+| **RIVET** | 攻守自在の万能機 | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
+| **BASTION** | 重装甲の突破役 | 分厚い装甲で前へ。肩とラムの三連打で押し込む。 |
+| **SKID** | 音速のトリックスター | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
+| **GANTRY** | 怪力無双の重戦車 | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
+| **LOOM** | 有線式捕縛戦闘機 | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
+| **PRISM** | 自律端末制御機 | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
+| **CALDERA** | 超大型拠点破砕機 | 巨拳で飛び込みを迎え撃ち、振り下ろした脚で地面ごと踏み砕く。 |
+| **MANTIS** | 双環式近接強襲機 | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
+| **HF-XX** | 災厄を運ぶ鉄獣 | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
+| **HF-00** | 最終決戦用試作機 | 大股で間合いを詰め、腰を回したミドルキックで胴を狙う。 |
 
 ![LOOMがワイヤーを交差させて攻撃する場面](images/loom.png)
 
