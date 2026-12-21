@@ -10,21 +10,6 @@
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
 
-## アーケードの進み具合をひと目で
-
-通常8戦でタイマーの下に並ぶ目盛りは、金色が勝ち抜いた試合、白がいま戦っている試合です。ポーズ中や機体を選び直すときも、何戦目かを確認できます。
-
-7戦目までは勝利後に「作戦続行」、8戦目を制したら「作戦結果へ」を選んでください。
-
-![夕暮れの工業地帯で勝利したGANTRYと、8個の目盛りが金色にそろったリザルト](images/arcade-result.png)
-
-### 描画データとダウンロードの軽量化
-
-- 全10機の形状や塗装の精度を保ち、機体のメッシュが使うメモリを合計で約15％削減しました。
-- 使わなくなった画像を整理し、ZIPの圧縮設定を見直しました。ダウンロードサイズは前回の約214.6 MBから約201.6 MBになりました。
-
-対戦バランス、操作方法、クリアと解禁の条件は従来どおりです。
-
 <details>
 <summary>勝利画面を見る</summary>
 
@@ -52,6 +37,8 @@
 ![RIVETの踏み込みに合わせて火花と金属片が飛ぶ場面](images/impact.png)
 
 ## 設定と更新
+
+[v0.1.97](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)では、アーケードで何戦目かを表示し、メモリ使用量とZIPの容量を減らしました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
