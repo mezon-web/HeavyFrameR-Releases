@@ -2,20 +2,33 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.96（約205 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.96/HeavyFrameR-0.1.96-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.96/HeavyFrameR-0.1.96-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.96)　｜　[遊び方](遊び方.md)
+**[Windows 64bit版をダウンロード　v0.1.97（約192 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)　｜　[遊び方](遊び方.md)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
 
-## v0.1.96 の見どころ
+## アーケードの進み具合をひと目で
 
-勝利ポーズに合わせて、勝った機体の名前がパネルの中央に大きく現れます。下段には銀色の「WINS」。赤と青のメタリック文字を、通常8機と隠し2機の全機に用意しました。
+タイマーの下に並ぶ8個の目盛りは、金色が勝ち抜いた試合、白がいま戦っている試合です。ポーズ中や機体を選び直すときも、何戦目かを確認できます。
 
-- 勝利パネルの横幅を約10％縮め、機体と背景がより広く見えるようにしました。
-- 同じ機体同士の対戦でも、上段の型式番号と「1P」「2P」「CPU」などの表示で勝者を確認できます。
+7戦目までは勝利後に「作戦続行」、8戦目を制したら「作戦結果へ」を選んでください。
+
+![夕暮れの工業地帯で勝利したGANTRYと、8個の目盛りが金色にそろったリザルト](images/arcade-result.png)
+
+### 描画データとダウンロードの軽量化
+
+- 全10機の形状や塗装の精度を保ち、機体のメッシュが使うメモリを合計で約15％削減しました。
+- 使わなくなった画像を整理し、ZIPの圧縮設定を見直しました。ダウンロードサイズは前回の約205 MiBから約192 MiBになりました。
+
+対戦バランス、操作方法、クリアと解禁の条件は従来どおりです。
+
+<details>
+<summary>勝利画面を見る</summary>
 
 <a href="images/victory-red.png"><img src="images/victory-red.png" width="49%" alt="RIVETの勝利ポーズと赤い機体名"></a> <a href="images/victory-blue.png"><img src="images/victory-blue.png" width="49%" alt="HF-00の勝利ポーズと青い機体名"></a>
+
+</details>
 
 <details>
 <summary>タイトルと「プレイ」のメニュー画面を見る</summary>
@@ -59,7 +72,7 @@
 
 [全20種の必殺技と使いどころ](遊び方.md#必殺技)
 
-アーケードの最終2戦を練習できる隠しモードもあります。[ボス戦の出し方](遊び方.md#最終2戦を練習する)
+[クリア後の練習に使える隠しモード](遊び方.md#隠しモード)（終盤の内容を含みます）
 
 ## 8つのホームステージと地下格納庫
 
