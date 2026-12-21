@@ -2,7 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[Windows 64bit版をダウンロード　v0.1.97（約192 MiB）](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip)**　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip.sha256)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)　｜　[遊び方](遊び方.md)
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip)**　｜　v0.1.97・Windows x64・ZIP・約201.6 MB
+
+[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip.sha256)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -10,7 +12,7 @@
 
 ## アーケードの進み具合をひと目で
 
-タイマーの下に並ぶ8個の目盛りは、金色が勝ち抜いた試合、白がいま戦っている試合です。ポーズ中や機体を選び直すときも、何戦目かを確認できます。
+通常8戦でタイマーの下に並ぶ目盛りは、金色が勝ち抜いた試合、白がいま戦っている試合です。ポーズ中や機体を選び直すときも、何戦目かを確認できます。
 
 7戦目までは勝利後に「作戦続行」、8戦目を制したら「作戦結果へ」を選んでください。
 
@@ -19,7 +21,7 @@
 ### 描画データとダウンロードの軽量化
 
 - 全10機の形状や塗装の精度を保ち、機体のメッシュが使うメモリを合計で約15％削減しました。
-- 使わなくなった画像を整理し、ZIPの圧縮設定を見直しました。ダウンロードサイズは前回の約205 MiBから約192 MiBになりました。
+- 使わなくなった画像を整理し、ZIPの圧縮設定を見直しました。ダウンロードサイズは前回の約214.6 MBから約201.6 MBになりました。
 
 対戦バランス、操作方法、クリアと解禁の条件は従来どおりです。
 
@@ -48,6 +50,10 @@
 ゲームパッドはX・Yでパンチ、A・Bでキック。攻めてゲージがたまったら、RBでLv1、RTでLv2の必殺技を出せます。[キーボード操作とボタン配置](遊び方.md#操作方法)も確認できます。
 
 ![RIVETの踏み込みに合わせて火花と金属片が飛ぶ場面](images/impact.png)
+
+## 設定と更新
+
+ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
 ## 全10機の戦い方
 
@@ -82,4 +88,7 @@
 
 [ステージ一覧](遊び方.md#ステージ選択)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[旧版からの設定の引き継ぎ](遊び方.md#更新時の設定の引き継ぎ)
 
-Created by Mezon-R　© 2026 Mezon-R
+## クレジット
+
+Created by Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
