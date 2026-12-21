@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip)**　｜　v0.1.97・Windows x64・ZIP・約201.6 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.98/HeavyFrameR-0.1.98-win-x64.zip)**　｜　v0.1.98・Windows x64・ZIP・約201.6 MB
 
-[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.97/HeavyFrameR-0.1.97-win-x64.zip.sha256)
+[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.98)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.1.98/HeavyFrameR-0.1.98-win-x64.zip.sha256)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.1.97](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.97)では、アーケードで何戦目かを表示し、メモリ使用量とZIPの容量を減らしました。
+[v0.1.98](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.1.98)では、LOOMの引き寄せ後に先手を取れるようにし、PRISMの光輪が追撃で浮いた相手も追うようにしました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -53,7 +53,7 @@
 | **SKID** | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
 | **GANTRY** | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
 | **LOOM** | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
-| **PRISM** | 相手の踏み込みに反撃を合わせ、浮遊ユニットで退路をふさぐ。 |
+| **PRISM** | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
 | **CALDERA** | 巨拳で飛び込みを迎え撃ち、振り下ろした脚で地面ごと踏み砕く。 |
 | **MANTIS** | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
 | **HF-XX** | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
