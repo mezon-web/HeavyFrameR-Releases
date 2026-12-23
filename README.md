@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.4/HeavyFrameR-0.2.4-win-x64.zip)**　｜　v0.2.4・Windows x64・ZIP・約220.3 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.5/HeavyFrameR-0.2.5-win-x64.zip)**　｜　v0.2.5・Windows x64・ZIP・約220.3 MB
 
-[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.4)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.4/HeavyFrameR-0.2.4-win-x64.zip.sha256)
+[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.5)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.5/HeavyFrameR-0.2.5-win-x64.zip.sha256)
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.4](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.4)では、全10機の装甲を更新しました。肩や前腕の装甲板に厚みを持たせ、段差にかかっていたラインや機体番号を整えました。RIVETは胸元のV字装甲と両肩のダクトが新しくなりました。
+[v0.2.5](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.5)では、全10機の腕と拳の輪郭や明暗を調整しました。胴体の前で腕を構えたときも、手前の拳の動きを追いやすくなりました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
