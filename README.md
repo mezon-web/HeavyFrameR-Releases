@@ -2,13 +2,13 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.7/HeavyFrameR-0.2.7-win-x64.zip)**　｜　v0.2.7・Windows x64・ZIP・約221.5 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.8/HeavyFrameR-0.2.8-win-x64.zip)**　｜　v0.2.8・Windows x64・ZIP・約221.5 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.7)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.7/HeavyFrameR-0.2.7-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.8)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.8/HeavyFrameR-0.2.8-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
-<a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/world-breaker-duel.png"><img src="images/world-breaker-duel.png" width="49%" alt="火山のステージでCALDERAが地面を叩き割り、炎がMANTISの足元を包む瞬間"></a>
+<a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/comet-knuckle.jpg"><img src="images/comet-knuckle.jpg" width="49%" alt="CALDERAが背中のブースターを噴かし、隕鉄拳でRIVETに突進する場面"></a>
 
 <details>
 <summary>勝利画面を見る</summary>
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.7](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.7)で、BASTIONとCALDERAのLv1必殺技を一新しました。錨で相手を引き寄せる「牽引錨」と、巨拳を三回転させる「大旋風」を使えます。
+[v0.2.8](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.8)で、CALDERAのLv2とSKIDの両必殺技を一新しました。CALDERAは地上で「噴火昇竜」、空中で「隕鉄拳」を繰り出します。SKIDには、遠距離から攻め込む「側溝滑り」と、近中距離で畳みかける「高速輪舞」が加わりました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -52,11 +52,11 @@
 | --- | --- | --- |
 | **RIVET** | 攻守自在の万能機 | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
 | **BASTION** | 重装甲の突破役 | 錨で相手を引き寄せ、右アッパーで吹き飛ばす。 |
-| **SKID** | 音速のトリックスター | 高い打点をくぐり、車輪を跳ね上げて相手を浮かせる。 |
+| **SKID** | 音速のトリックスター | 車輪で足元を削り、回転蹴りで相手を吹き飛ばす。 |
 | **GANTRY** | 怪力無双の重戦車 | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
 | **LOOM** | 有線式捕縛戦闘機 | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
 | **PRISM** | 自律端末制御機 | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
-| **CALDERA** | 超大型拠点破砕機 | 巨拳で飛び込みを迎え撃ち、三回転の大旋風で踏み込む相手を捉える。 |
+| **CALDERA** | 超大型拠点破砕機 | 地上では噴火昇竜で打ち上げ、空中からは隕鉄拳で突っ込む。 |
 | **MANTIS** | 双環式近接強襲機 | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
 | **HF-XX** | 災厄を運ぶ鉄獣 | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
 | **HF-00** | 最終決戦用試作機 | 大股で間合いを詰め、腰を回したミドルキックで胴を狙う。 |
