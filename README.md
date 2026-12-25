@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.8/HeavyFrameR-0.2.8-win-x64.zip)**　｜　v0.2.8・Windows x64・ZIP・約221.5 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.9/HeavyFrameR-0.2.9-win-x64.zip)**　｜　v0.2.9・Windows x64・ZIP・約221.5 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.8)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.8/HeavyFrameR-0.2.8-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.9)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.9/HeavyFrameR-0.2.9-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.8](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.8)で、CALDERAのLv2とSKIDの両必殺技を一新しました。CALDERAは地上で「噴火昇竜」、空中で「隕鉄拳」を繰り出します。SKIDには、遠距離から攻め込む「側溝滑り」と、近中距離で畳みかける「高速輪舞」が加わりました。
+[v0.2.9](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.9)では、GANTRYの地上投げの動きと演出を調整しました。空中では、近くの相手を真下に落とす「揚重機」と、抱えたまま二周する「大渦巻き」が使えます。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -53,7 +53,7 @@
 | **RIVET** | 攻守自在の万能機 | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
 | **BASTION** | 重装甲の突破役 | 錨で相手を引き寄せ、右アッパーで吹き飛ばす。 |
 | **SKID** | 音速のトリックスター | 車輪で足元を削り、回転蹴りで相手を吹き飛ばす。 |
-| **GANTRY** | 怪力無双の重戦車 | 四腕で前へ押し込み、ガードを固めた相手を投げる。 |
+| **GANTRY** | 怪力無双の重戦車 | 四腕で地上のガードを崩し、空中でも相手をつかんで投げる。 |
 | **LOOM** | 有線式捕縛戦闘機 | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
 | **PRISM** | 自律端末制御機 | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
 | **CALDERA** | 超大型拠点破砕機 | 地上では噴火昇竜で打ち上げ、空中からは隕鉄拳で突っ込む。 |
