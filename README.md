@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.10/HeavyFrameR-0.2.10-win-x64.zip)**　｜　v0.2.10・Windows x64・ZIP・約221.9 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.11/HeavyFrameR-0.2.11-win-x64.zip)**　｜　v0.2.11・Windows x64・ZIP・約183.6 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.10)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.10/HeavyFrameR-0.2.10-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.11)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.11/HeavyFrameR-0.2.11-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.10](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.10)では、LOOMとMANTISの必殺技を刷新しました。LOOMは爪で足元を払う「大鎌返し」と、ワイヤーを張って飛び込む「張力砲」を使えます。MANTISは「返照」で双環を投げて交差斬りにつなぎ、空中からは「ECLIPSE」を斜め下に放ちます。
+[v0.2.11](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.11)では、ダウンロード容量を約38 MB削減しました。雨や海のステージで床に機体を映す処理や、必殺技の火花と衝撃波の描画も軽くしました。技の性能や対戦ルールは変わりません。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
