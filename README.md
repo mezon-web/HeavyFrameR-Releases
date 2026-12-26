@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.9/HeavyFrameR-0.2.9-win-x64.zip)**　｜　v0.2.9・Windows x64・ZIP・約221.5 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.10/HeavyFrameR-0.2.10-win-x64.zip)**　｜　v0.2.10・Windows x64・ZIP・約221.9 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.9)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.9/HeavyFrameR-0.2.9-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.10)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.10/HeavyFrameR-0.2.10-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.9](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.9)では、GANTRYの地上投げの動きと演出を調整しました。空中では、近くの相手を真下に落とす「揚重機」と、抱えたまま二周する「大渦巻き」が使えます。
+[v0.2.10](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.10)では、LOOMとMANTISの必殺技を刷新しました。LOOMは爪で足元を払う「大鎌返し」と、ワイヤーを張って飛び込む「張力砲」を使えます。MANTISは「返照」で双環を投げて交差斬りにつなぎ、空中からは「ECLIPSE」を斜め下に放ちます。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -54,10 +54,10 @@
 | **BASTION** | 重装甲の突破役 | 錨で相手を引き寄せ、右アッパーで吹き飛ばす。 |
 | **SKID** | 音速のトリックスター | 車輪で足元を削り、回転蹴りで相手を吹き飛ばす。 |
 | **GANTRY** | 怪力無双の重戦車 | 四腕で地上のガードを崩し、空中でも相手をつかんで投げる。 |
-| **LOOM** | 有線式捕縛戦闘機 | 遠くからアンカー突きで牽制し、ワイヤーで手元へ引き寄せる。 |
+| **LOOM** | 有線式捕縛戦闘機 | 遠くから爪で足元を払い、両爪を掛けて一気に飛び込む。 |
 | **PRISM** | 自律端末制御機 | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
 | **CALDERA** | 超大型拠点破砕機 | 地上では噴火昇竜で打ち上げ、空中からは隕鉄拳で突っ込む。 |
-| **MANTIS** | 双環式近接強襲機 | 双環の三連斬で踏み込み、相手に触れた反動で間合いを取り直す。 |
+| **MANTIS** | 双環式近接強襲機 | 双環を投げて相手を貫き、戻った刃を受け止めて交差斬りで仕留める。 |
 | **HF-XX** | 災厄を運ぶ鉄獣 | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
 | **HF-00** | 最終決戦用試作機 | 大股で間合いを詰め、腰を回したミドルキックで胴を狙う。 |
 
