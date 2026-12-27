@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.13/HeavyFrameR-0.2.13-win-x64.zip)**　｜　v0.2.13・Windows x64・ZIP・約176.7 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.14/HeavyFrameR-0.2.14-win-x64.zip)**　｜　v0.2.14・Windows x64・ZIP・約171.9 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.13)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.13/HeavyFrameR-0.2.13-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.14)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.14/HeavyFrameR-0.2.14-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.13](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.13)では、CPUが操作するCALDERAが相手の隙に「噴火突き」を狙い、弱攻撃から「大陸割り」につなげる機会が増えました。全機体の技の性能に変更はありません。
+[v0.2.14](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.14)では、体力ゲージや火花の描画を軽くし、対戦中のメモリ使用量を抑えました。画質と音質を保ったまま、ダウンロード容量も約4.8 MB削減しました。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
