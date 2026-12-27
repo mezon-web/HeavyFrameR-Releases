@@ -2,9 +2,9 @@
 
 巨拳で飛び込みを叩き落とすか、双環で斬り込んで反撃をかわすか。体格も得意な間合いも異なる通常8機と隠し2機で戦う、Windows用の1対1メカ格闘ゲームです。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.11/HeavyFrameR-0.2.11-win-x64.zip)**　｜　v0.2.11・Windows x64・ZIP・約183.6 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.12/HeavyFrameR-0.2.12-win-x64.zip)**　｜　v0.2.12・Windows x64・ZIP・約176.7 MB
 
-<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.11)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.11/HeavyFrameR-0.2.11-win-x64.zip.sha256)</sup>
+<sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.12)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.12/HeavyFrameR-0.2.12-win-x64.zip.sha256)</sup>
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
@@ -38,7 +38,7 @@
 
 ## 設定と更新
 
-[v0.2.11](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.11)では、ダウンロード容量を約38 MB削減しました。雨や海のステージで床に機体を映す処理や、必殺技の火花と衝撃波の描画も軽くしました。技の性能や対戦ルールは変わりません。
+[v0.2.12](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.12)では、全10機の通常技62種の動きと、4段階のCPUの反撃を調整しました。SKIDはジャンプ中にRBで「斜走連刃」、RTで「灼熱輪鋸」を繰り出せます。[通常技の変更と使い方](遊び方.md#通常技の使い分け)もご覧ください。
 
 ゲームを終了し、旧版の `UserData` を新しい `Heavy Frame R.exe` の隣にコピーすると、設定と解禁状態を引き継げます。新版ですでに遊んでいる場合は、上書き前に新版の設定もバックアップしてください。
 
@@ -51,8 +51,8 @@
 | 機体 | 肩書 | 試してみたい一手 |
 | --- | --- | --- |
 | **RIVET** | 攻守自在の万能機 | 踏み込んで拳を届かせ、足裏で相手を真横に吹き飛ばす。 |
-| **BASTION** | 重装甲の突破役 | 錨で相手を引き寄せ、右アッパーで吹き飛ばす。 |
-| **SKID** | 音速のトリックスター | 車輪で足元を削り、回転蹴りで相手を吹き飛ばす。 |
+| **BASTION** | 重装甲の突破役 | 錨で相手を押し出してから引き寄せ、右アッパーで吹き飛ばす。 |
+| **SKID** | 音速のトリックスター | 地上では車輪で足元を削り、空中では縦回転から着地の蹴りで吹き飛ばす。 |
 | **GANTRY** | 怪力無双の重戦車 | 四腕で地上のガードを崩し、空中でも相手をつかんで投げる。 |
 | **LOOM** | 有線式捕縛戦闘機 | 遠くから爪で足元を払い、両爪を掛けて一気に飛び込む。 |
 | **PRISM** | 自律端末制御機 | 相手の踏み込みに反撃を合わせ、追尾する光輪に合わせて打撃を重ねる。 |
