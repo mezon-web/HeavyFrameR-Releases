@@ -6,11 +6,11 @@
 
 <sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.15)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.15/HeavyFrameR-0.2.15-win-x64.zip.sha256)</sup>
 
-## 公式PV「五十回目の号砲」
+## プロモーション映像
 
 <sub>1分05秒　｜　スピーカーのアイコンで音声をオンにできます。アーケード終盤の機体も登場します。</sub>
 
-https://github.com/user-attachments/assets/4dc09fe4-ad8f-47f9-8fed-76233ba5435e
+https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
