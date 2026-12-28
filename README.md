@@ -4,9 +4,9 @@
 
 最初から選べるのは**8機**。アーケードをクリアすると2機が加わり、**全10機**で遊べます。1台のPCで2人対戦も楽しめます。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.15/HeavyFrameR-0.2.15-win-x64.zip)**　｜　v0.2.15・Windows x64・ZIP・約171.9 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.16/HeavyFrameR-0.2.16-win-x64.zip)**　｜　v0.2.16・Windows x64・ZIP・約168.8 MB
 
-<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.15)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.15/HeavyFrameR-0.2.15-win-x64.zip.sha256)</sup>
+<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.16)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.16/HeavyFrameR-0.2.16-win-x64.zip.sha256)</sup>
 
 ## プロモーション映像
 
@@ -94,7 +94,7 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 旧版の設定と解禁状態は、`UserData` フォルダーごと引き継げます。すでに新版で遊んでいる場合は、上書き前に[引き継ぎ手順](遊び方.md#更新時の設定の引き継ぎ)を確認してください。
 
-[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.15の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.15)
+[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.16の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.16)
 
 ## クレジット
 
