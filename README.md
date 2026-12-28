@@ -6,6 +6,12 @@
 
 <sup>[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.15)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.15/HeavyFrameR-0.2.15-win-x64.zip.sha256)</sup>
 
+## 公式PV「五十回目の号砲」
+
+<sub>1分05秒　｜　スピーカーのアイコンで音声をオンにできます。アーケード終盤の機体も登場します。</sub>
+
+https://github.com/user-attachments/assets/4dc09fe4-ad8f-47f9-8fed-76233ba5435e
+
 ![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/comet-knuckle.jpg"><img src="images/comet-knuckle.jpg" width="49%" alt="CALDERAが背中のブースターを噴かし、隕鉄拳でRIVETに突進する場面"></a>
