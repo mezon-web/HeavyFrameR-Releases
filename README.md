@@ -4,9 +4,9 @@
 
 最初から選べるのは**8機**。アーケードをクリアすると2機が加わり、**全10機**で遊べます。1台のPCで2人対戦も楽しめます。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.17/HeavyFrameR-0.2.17-win-x64.zip)**　｜　v0.2.17・Windows x64・ZIP・約168.1 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.18/HeavyFrameR-0.2.18-win-x64.zip)**　｜　v0.2.18・Windows x64・ZIP・約168.1 MB
 
-<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.17)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.17/HeavyFrameR-0.2.17-win-x64.zip.sha256)</sup>
+<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.18)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.18/HeavyFrameR-0.2.18-win-x64.zip.sha256)</sup>
 
 ## プロモーション映像
 
@@ -92,6 +92,8 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 ## 設定と更新
 
+**v0.2.18** では、KOの一撃が決まった直後からスローがかかります。火花が散り、装甲が飛び、相手が吹き飛ぶにつれて、なめらかに元の速さに戻ります。
+
 <details>
 <summary>v0.2.17の装甲と噴射口の調整を見る</summary>
 
@@ -101,7 +103,7 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 旧版の設定と解禁状態は、`UserData` フォルダーごと引き継げます。すでに新版で遊んでいる場合は、上書き前に[引き継ぎ手順](遊び方.md#更新時の設定の引き継ぎ)を確認してください。
 
-[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.17の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.17)
+[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.18の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.18)
 
 ## クレジット
 
