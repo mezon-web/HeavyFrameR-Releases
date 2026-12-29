@@ -92,15 +92,6 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 ## 設定と更新
 
-**v0.2.19** では、BASTIONのLv1「HARPOON」で相手の体力が残りわずかでも、錨で引き寄せて右アッパーを決めた瞬間にKOスローに入ります。
-
-<details>
-<summary>v0.2.17の装甲と噴射口の調整を見る</summary>
-
-![RIVETの肩の縁とSKIDの噴射口。左が調整前、右がv0.2.17](images/armor-fit.png)
-
-</details>
-
 旧版の設定と解禁状態は、`UserData` フォルダーごと引き継げます。すでに新版で遊んでいる場合は、上書き前に[引き継ぎ手順](遊び方.md#更新時の設定の引き継ぎ)を確認してください。
 
 [CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.19の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.19)
