@@ -14,7 +14,7 @@
 
 https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
-![夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION](images/boost-strike.png)
+<a href="images/boost-strike.png"><img src="images/boost-strike.png" width="49%" alt="夕暮れの工業地帯で、ブースターを噴かせて飛び込むRIVETと拳を構えるBASTION"></a> <a href="images/prism.png"><img src="images/prism.png" width="49%" alt="地球を見下ろす軌道上で、PRISMの青い光輪がRIVETを包み込む場面"></a>
 
 <a href="images/eclipse.png"><img src="images/eclipse.png" width="49%" alt="月下の竹林でMANTISの双環がRIVETを挟み撃ちにする瞬間"></a> <a href="images/comet-knuckle.jpg"><img src="images/comet-knuckle.jpg" width="49%" alt="CALDERAが背中のブースターを噴かし、隕鉄拳でRIVETに突進する場面"></a>
 
@@ -28,13 +28,11 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 <details>
 <summary>タイトルと「プレイ」のメニュー画面を見る</summary>
 
-![Heavy Frame R タイトル画面](images/title.png)
-
-![アーケードを先頭に5つのモードが並ぶプレイメニュー](images/play.png)
+<a href="images/title.png"><img src="images/title.png" width="49%" alt="Heavy Frame R タイトル画面"></a> <a href="images/play.png"><img src="images/play.png" width="49%" alt="アーケードを先頭に5つのモードが並ぶプレイメニュー"></a>
 
 </details>
 
-## 全10機の戦い方
+## 機体紹介
 
 ### 最初から選べる8機
 
@@ -44,31 +42,31 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 <a href="images/armor-loom-prism.png"><img src="images/armor-loom-prism.png" width="49%" alt="LOOMとPRISMの機体選択画面"></a> <a href="images/armor-caldera-mantis.png"><img src="images/armor-caldera-mantis.png" width="49%" alt="CALDERAとMANTISの機体選択画面"></a>
 
-| 機体 | 特徴 | 試してみたい一手 |
+| 機体 | 型式・分類 | 機体解説 |
 | --- | --- | --- |
-| **RIVET** | 攻守自在の万能機 | 少し離れたところからブーストパンチで飛び込む。 |
-| **BASTION** | 重装甲の突破役 | 撃ち出した錨で相手を引き寄せ、右アッパーを叩き込む。 |
-| **SKID** | 音速のトリックスター | 車輪で足元を削り、最後の一蹴りで相手を浮かせる。 |
-| **GANTRY** | 怪力無双の重戦車 | ガードを固めた相手を四腕でつかんで投げる。 |
-| **LOOM** | 有線式捕縛戦闘機 | 遠くの相手に両爪を引っ掛け、ワイヤーの張力で一気に飛び込む。 |
-| **PRISM** | 自律端末制御機 | 追尾する光輪で相手を足止めし、本体で追撃する。 |
-| **CALDERA** | 超大型拠点破砕機 | 地上では噴火昇竜で打ち上げ、空中からは隕鉄拳で突っ込む。 |
-| **MANTIS** | 双環式近接強襲機 | 空中から斜め下に双環を投げ、戻ってきた刃で追い打ちをかける。 |
+| **RIVET**<br>リベット | RV-07<br>重装突撃型 | 格闘戦から射撃戦まで幅広く対応する万能機。ブースターを活かした突撃を得意とする。 |
+| **BASTION**<br>バスティオン | BS-42<br>重装圧壊型 | 重装甲と巨大な両拳を誇る重量級機体。牽引錨で敵機を引き寄せ、剛拳で粉砕する。 |
+| **SKID**<br>スキッド | SK-03<br>高速変形型 | 小柄な車輪駆動機。地を這うような高速滑走と変幻自在の回転攻撃で敵機を翻弄する。 |
+| **GANTRY**<br>ガントリー | GN-88<br>四腕重機型 | 圧倒的な膂力を誇る四腕の重機型機体。その怪力の前では強固なガードさえも無意味となる。 |
+| **LOOM**<br>ルーム | LM-31<br>伸縮格闘型 | 有線式の鉤爪を操る特殊格闘機。ワイヤーの張力を利用して自らを弾丸のように射出する。 |
+| **PRISM**<br>プリズム | PR-56<br>浮遊迎撃型 | 自律制御された光輪を操る浮遊機体。優れた迎撃能力と多方向からの同時攻撃を特徴とする。 |
+| **CALDERA**<br>カルデラ | CL-90<br>超大型圧砕型 | 全機体中最大の巨体を誇る拠点破砕機。桁外れの重量と推進力が圧倒的な破壊力を生み出す。 |
+| **MANTIS**<br>マンティス | MT-19<br>軽量双環型 | 一対の環状刃を装備した軽量強襲機。高速機動と双環の投擲を組み合わせ、敵機を挟撃する。 |
 
-### アーケードをクリアすると選べる2機
+### アーケードクリアで解禁される2機
 
-| 機体 | 特徴 | 試してみたい一手 |
+| 機体 | 型式・分類 | 機体解説 |
 | --- | --- | --- |
-| **HF-XX** | 災厄を運ぶ鉄獣 | 誘導弾を放ち、着弾に合わせて本体で攻め込む。 |
-| **HF-00** | 最終決戦用試作機 | 肘打ちで一気に間合いを詰め、強キックで相手を打ち上げる。 |
+| **HF-XX** | TYPE X<br>四脚重武装型 | 四脚の巨体に重火器を搭載した移動要塞。驚異的な耐久力と誘導弾の一斉射撃で戦場を制圧する。 |
+| **HF-00** | TYPE 0<br>高機動決戦型 | 圧倒的な機動力と攻撃性能を兼ね備えた最終決戦用試作機。神速の連撃と掌部ビームで敵を葬る。 |
 
-![LOOMが両爪をRIVETに掛けてSLINGSHOTを放つ場面](images/loom.png)
+<p align="center"><a href="images/loom.png"><img src="images/loom.png" width="49%" alt="LOOMが両爪をRIVETに掛けてSLINGSHOTを放つ場面"></a></p>
 
 [全10機の必殺技と使いどころ](遊び方.md#必殺技)　｜　[ボス戦に直接挑める隠しモード](遊び方.md#隠しモード)
 
 ## 月夜の竹林から、地球を見下ろす軌道上まで
 
-![月下竹林発電所 MOON GROVEのステージ選択画面](images/stage.png)
+<p align="center"><a href="images/stage.png"><img src="images/stage.png" width="49%" alt="月下竹林発電所 MOON GROVEのステージ選択画面"></a></p>
 
 工業地帯では、ラウンドが進むにつれてクレーンの向こうに夕日が沈み、工場に明かりがともります。吹雪の雪原で最終ラウンドを迎えると、夜空にはオーロラが。
 
@@ -88,7 +86,7 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 [操作一覧・ガード・ダッシュ](遊び方.md#操作方法)　｜　[モードの選び方](遊び方.md#モードの選び方)
 
-![RIVETのブーストパンチがBASTIONに当たり火花が散る瞬間](images/impact.png)
+<p align="center"><a href="images/impact.png"><img src="images/impact.png" width="49%" alt="RIVETのブーストパンチがBASTIONに当たり火花が散る瞬間"></a></p>
 
 ## 設定と更新
 
