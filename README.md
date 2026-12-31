@@ -1,8 +1,10 @@
 # Heavy Frame R　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=SGVhdnkgRnJhbWUgUg)</sup></sub>
 
-飛び込みを巨拳で叩き落とすか、戻る双環で引き寄せて斬り込むか。**Heavy Frame R** は、体格も得意な間合いも違うメカで戦う、Windows向けの1対1格闘ゲームです。
+**鋼鉄の激突を、その手で。**
 
-最初から選べるのは**8機**。アーケードをクリアすると2機が加わり、**全10機**で遊べます。1台のPCで2人対戦も楽しめます。
+**Heavy Frame R** は、重量感あふれるメカ同士の戦いを楽しめる、Windows向け対戦格闘ゲームです。
+
+シンプルな操作で繰り出せる多彩な必殺技、ダメージに応じて剥がれ落ちる装甲、戦いの進行とともに表情を変えるステージ。全10機、全9ステージで繰り広げられる鋼鉄の決闘をお楽しみください。
 
 **[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.19/HeavyFrameR-0.2.19-win-x64.zip)**　｜　v0.2.19・Windows x64・ZIP・約168.1 MB
 
