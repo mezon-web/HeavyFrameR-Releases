@@ -6,9 +6,9 @@
 
 機体ごとに得意な戦い方が異なり、ダメージを受けると装甲が剥がれていきます。舞台は工業地帯や雪原など全9ステージ。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.19/HeavyFrameR-0.2.19-win-x64.zip)**　｜　v0.2.19・Windows x64・ZIP・約168.1 MB
+**[ゲームをダウンロード](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.20/HeavyFrameR-0.2.20-win-x64.zip)**　｜　v0.2.20・Windows x64・ZIP・約168.4 MB
 
-<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.19)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.19/HeavyFrameR-0.2.19-win-x64.zip.sha256)</sup>
+<sup>[操作方法](遊び方.md#操作方法)　｜　[遊び方](遊び方.md)　｜　[更新内容](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.20)　｜　[リリース一覧](https://github.com/mezon-web/HeavyFrameR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/HeavyFrameR-Releases/releases/download/v0.2.20/HeavyFrameR-0.2.20-win-x64.zip.sha256)</sup>
 
 ## プロモーション映像
 
@@ -94,7 +94,7 @@ https://github.com/user-attachments/assets/ef0c7111-636b-43cb-8dd0-1f926d20a060
 
 旧版の設定と解禁状態は、`UserData` フォルダーごと引き継げます。すでに新版で遊んでいる場合は、上書き前に[引き継ぎ手順](遊び方.md#更新時の設定の引き継ぎ)を確認してください。
 
-[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.19の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.19)
+[CPUの強さ](遊び方.md#cpuの強さ)　｜　[ゲームスピード](遊び方.md#ゲームスピード)　｜　[英語アナウンスの音量](遊び方.md#英語アナウンス)　｜　[v0.2.20の変更点](https://github.com/mezon-web/HeavyFrameR-Releases/releases/tag/v0.2.20)
 
 ## クレジット
 
